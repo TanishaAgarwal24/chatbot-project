@@ -1,0 +1,13 @@
+ .app-con {
+   max-width: 600px;
+   margin-left: auto;
+   margin-right: auto;
+   display: flex;
+   height: 100vh;
+   flex-direction: column;
+ }
+
+ .welcome {
+    color: rgb(120, 120, 120);
+    text-align: center;
+}
